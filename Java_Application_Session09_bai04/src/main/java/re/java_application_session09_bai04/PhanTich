@@ -1,0 +1,6 @@
+Để giữ dữ liệu xuyên suốt 3 bước đăng ký, có hai cách chính. Cách thứ nhất là dùng input hidden trong
+HTML để gửi kèm dữ liệu từ bước trước sang bước sau. Cách này không dùng bộ nhớ server nhưng dữ liệu
+nằm ở phía client nên người dùng có thể sửa bằng F12, không an toàn. Cách thứ hai là dùng @SessionAttributes
+của Spring để lưu dữ liệu tạm trong session trên server. Cách này an toàn hơn vì người dùng không thể can thiệp
+ trực tiếp, đồng thời code cũng gọn hơn. Tuy nhiên nếu không xoá session sau khi hoàn tất thì có thể gây tốn bộ
+  nhớ khi nhiều người dùng bỏ dở giữa chừng.
